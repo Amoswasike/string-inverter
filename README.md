@@ -7,10 +7,7 @@ Built with **HTML5**, **Tailwind CSS**, and **Vanilla JavaScript**.
 ---
 
 ## 🚀 Live Demo
-
-👉 Coming Soon
-
----
+👉 https://string-inverter.netlify.app/
 
 ## 📸 Preview
 
