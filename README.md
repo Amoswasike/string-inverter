@@ -1,101 +1,116 @@
-
-
-# 📄 `README.md`
-
-```md
 # 🔁 String Inverter
 
-A simple and interactive web app that reverses user input strings in real-time using JavaScript.
+An interactive web application that reverses user input text in real-time using JavaScript.
 
-Built with **HTML**, **Tailwind CSS**, and **JavaScript**.
+Built with **HTML5**, **Tailwind CSS**, and **Vanilla JavaScript**.
 
 ---
 
 ## 🚀 Live Demo
-👉 https://your-live-link.netlify.app
+
+👉 Coming Soon
 
 ---
 
 ## 📸 Preview
 
-![App Screenshot](./screenshots/screenshot.png)
+![String Inverter Screenshot](./screenshots/screenshot.png)
 
 ---
 
 ## ✨ Features
 
-- 🔁 Auto-reverse text on typing
-- 🧹 Clear input and output instantly
+- 🔁 Reverse text instantly while typing
+- 🧹 Clear input and output with one click
 - 📋 Copy reversed text to clipboard
 - 🔢 Live character counter
-- 📱 Responsive UI design
+- 📱 Fully responsive design
+- ⚡ Smooth and lightweight performance
 
 ---
 
 ## 🛠️ Tech Stack
 
 - HTML5
-- :contentReference[oaicite:0]{index=0}
+- Tailwind CSS
 - Vanilla JavaScript
 
 ---
 
 ## 📂 Project Structure
 
-```
-
+```bash
 string-inverter/
+│
 ├── index.html
-├── script.js
-└── README.md
-
-````
+├── README.md
+│
+├── js/
+│   ├── main.js
+│   ├── dom.js
+│   ├── events.js
+│   └── utils.js
+│
+└── screenshots/
+    └── screenshot.png
+```
 
 ---
 
 ## ⚙️ How It Works
 
-1. User types text into the input field  
-2. JavaScript listens for input events  
-3. Text is reversed using:
+1. The user types text into the input field
+2. JavaScript listens for input events
+3. The string is reversed using:
 
 ```js
-text.split("").reverse().join("")
-````
+text.split("").reverse().join("");
+```
 
-4. Output is displayed instantly on the UI
+4. The reversed text updates instantly on the UI
 
 ---
 
-## 🧠 Key Concepts Learned
+## 🧠 Concepts Practiced
 
-* DOM manipulation
-* Event listeners
-* String methods
-* Clipboard API
-* Real-time UI updates
+- DOM Manipulation
+- Event Listeners
+- JavaScript String Methods
+- Clipboard API
+- Real-Time UI Updates
+- Modular JavaScript Structure
+
+---
+
+## 🧪 Example
+
+| Input | Output |
+|------|------|
+| hello | olleh |
+| JavaScript | tpircSavaJ |
+| OpenAI | IAnepO |
 
 ---
 
 ## 🧹 Future Improvements
 
-* Add dark/light mode toggle
-* Add animation effects
-* Save history of reversed strings
-* Add keyboard shortcuts
-* Convert to React version
+- 🌙 Dark / Light mode toggle
+- ✨ Typing animations
+- 🕘 Save reversal history
+- ⌨️ Keyboard shortcuts
+- ⚛️ React version
+- 🌐 Deploy live demo
 
 ---
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Amos Wasike**
 
-* GitHub: [https://github.com/yourusername](https://github.com/yourusername)
-* Portfolio: [https://your-portfolio.netlify.app](https://your-portfolio.netlify.app)
+- GitHub: https://github.com/Amoswasike
 
 ---
 
 ## 📜 License
 
-This project is open source and free to use.
+This project is open source and free to use under the MIT License.
