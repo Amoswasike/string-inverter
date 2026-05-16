@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>String Inverter</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Custom Styles -->
+  <style>
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+</style>
+</head>
+<body class="bg-slate-900 text-white flex items-center justify-center min-h-screen">
+
+  <div class="bg-slate-900 p-8 rounded-2xl shadow-xl w-full max-w-md animate-fadeIn transition-all duration-500">
+    <h1 class="text-2xl font-bold text-center mb-6">String Inverter</h1>
+
+    <!-- Input Field -->
+    <input type="text" id="userInput" placeholder="Enter text..." class="w-full p-3 rounded-lg  text-black focus:outline-none transition-all duration-300 focus:ring-4 focus:ring-blue-500  " />
+
+    <!--Counter-->
+    <p id="counter" class="text-sm text-slate-300 mt-2">Characters: 0</p>
+
+    <!--Buttons-->
+    <div class="flex gap-2 mt-4">
+      <button id="clearBtn" class="flex-1 bg-red-500 hover:bg-red-600 active:scale-95
+         transition-all duration-200 p-2 rounded-lg">
+        Clear
+      </button>
+      <button id="copyBtn" class="flex-1 bg-green-500 hover:bg-green-600 active:scale-95
+         transition-all duration-200 p-2 rounded-lg">
+        Copy
+      </button>
+
+    </div>
+
+    <!--Result-->
+  <p id="result" class="mt-6 text-center text-xl font-mono break-words
+         opacity-0 transition-all duration-300">
+
+  </p>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
